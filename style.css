@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+
+--Light-red: hsl(0, 100%, 94%);
+--Orangey-yellow: hsl(40, 100%, 94%);
+--Green-teal: hsl(165, 100%, 90%);
+--Cobalt-blue: hsl(234, 85%, 45%);
+
+/* ## Gradients */
+
+--Lights-late-blue: hsl(252, 100%, 67%);
+--Light-roya-lblue: hsl(241, 81%, 54%);
+
+--Violet-blue: hsla(256, 72%, 46%, 1);
+--Persian-blue : hsla(241, 72%, 46%, 0);
+
+/* ### Neutral */
+
+--White: hsl(0, 0%, 100%);
+--Pale-blue: hsl(221, 100%, 96%);
+--Light-lavender: hsl(241, 100%, 89%);
+--Dark-gray-blue: hsl(224, 30%, 27%);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: var(--Pale-blue);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.summary-component{
+    display: flex;
+    flex-direction: row;
+    background: var(--White);
+    border-radius: 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 25px rgba(153, 174, 244, 0.895)
+    
+}
+.great{
+    background: linear-gradient(180deg, var(--Lights-late-blue), var(--Light-roya-lblue));
+    height: 100%;
+    width: 100%;
+    font-family: "Hanken Grotesk",sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    padding-top: 1rem;
+    border-radius: 20px;
+}
+.result h5{
+    color: var(--Light-lavender);
+}
+.num{
+    background: linear-gradient(360deg, var(--Persian-blue), var(--Violet-blue));
+    height: 105px;
+    width: 105px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    color: var(--White);
+}
+.num p{
+    color: var(---Light-lavender);
+    opacity: 0.4;
+    font-size: 10px;
+    font-weight: 800;
+}
+.text-result{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0 40px;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+.text-result h2{
+    color: var(--White);
+    letter-spacing: 1px;
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+.text-result p{
+    color: var(--Light-lavender);
+    font-size: 12px;
+    line-height: 1.4;
+    opacity: 0.8;
+}
+
+.sum-data{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: var(--White);
+    padding: 25px;
+    gap: 1.5rem;
+    border-radius: 20px;
+}
+.sum-data h3{
+    font-family: "Hanken Grotesk",sans-serif;
+    color: var(--Dark-gray-blue);
+}
+.data{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+    font-size: 12px;
+}
+.alignbox{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    height: 30px;
+    /* background-color: aquamarine; */
+}
+label{
+    font-family: "Hanken Grotesk",sans-serif;
+    font-weight: 600;
+}
+.alignbox img{
+    height: 30px;
+    width: 15px;
+    margin-right: -40px;
+    margin-left: 10px;
+}
+.alignbox p{
+    font-family: "Hanken Grotesk",sans-serif;
+    color: var();
+    font-size: 10px;
+    margin-right: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+.red{
+    background: var(--Light-red);
+    border-radius: 5px;
+}
+.yellow{
+    background: var(--Orangey-yellow);
+    border-radius: 5px;
+}
+.green{
+   background: var(--Green-teal);
+    border-radius: 5px;
+}
+.blue{
+   background: var(--Pale-blue);
+    border-radius: 5px;
+}
+
+
+.btn button{
+    padding: 10px;
+    border: none;
+    width: 180px;
+    border-radius: 25px;
+    color: var(--White);
+    font-weight: 600;
+    background: var(--Dark-gray-blue);
+
+}
+.btn button:hover{
+    cursor: pointer;
+    background: var(--Cobalt-blue);
+}
